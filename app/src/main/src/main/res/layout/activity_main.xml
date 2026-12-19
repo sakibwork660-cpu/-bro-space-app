@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bro Space"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1A1C1E"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnAddClone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ নতুন অ্যাপ ক্লোন করুন"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ক্লোন করা অ্যাপসমূহ:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#374151"
+        android:layout_marginBottom="8dp"/>
+
+    <ListView
+        android:id="@+id/listClonedApps"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"/>
+
+</LinearLayout>
